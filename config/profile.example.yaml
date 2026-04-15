@@ -1,0 +1,112 @@
+candidate:
+  full_name: "Your Full Name"
+  email: "your.email@example.com"
+  phone: "+91-9876543210"
+  location: "Bangalore, Karnataka"
+  current_company: "Current Company Name"
+  current_role: "Software Engineer"
+  experience_years: 5
+  notice_period_days: 30
+  naukri_profile_url: "https://www.naukri.com/mnjuser/profile"
+  linkedin: "linkedin.com/in/yourname"
+
+naukri_credentials:
+  email: "your.naukri@email.com"
+  password: "CHANGE_ME_USE_ENV_VAR"
+
+resume_path: "/absolute/path/to/your/Resume.pdf"
+
+target_roles:
+  primary:
+    - "Senior Software Engineer"
+    - "Staff Engineer"
+  secondary:
+    - "Tech Lead"
+    - "Engineering Manager"
+  keywords_positive:
+    - "python"
+    - "backend"
+    - "distributed systems"
+    - "microservices"
+    - "aws"
+    - "system design"
+  keywords_negative:
+    - "intern"
+    - "fresher"
+    - "trainee"
+    - "lecturer"
+    - "academic"
+  seniority:
+    - "senior"
+    - "lead"
+    - "staff"
+    - "principal"
+    - "architect"
+
+compensation:
+  current_ctc: "15 LPA"
+  expected_ctc: "25-35 LPA"
+  currency: "INR"
+  minimum_ctc: "20 LPA"
+  current_ctc_fixed: "12 LPA"
+  current_ctc_variable: "3 LPA"
+
+screening_answers:
+  total_experience_years: 5
+  total_experience_months: 0
+  notice_period: "30 Days"
+  current_location: "Bangalore"
+  willing_to_relocate: true
+  highest_education: "B.Tech"
+  education_type: "Full Time"
+  has_gap: false
+  comfortable_night_shifts: false
+  comfortable_rotational_shifts: true
+  team_size_managed: 4
+  passport_valid: true
+  skills_experience:
+    Python: 5
+    "Machine Learning": 4
+    "Deep Learning": 3
+    "AWS": 3
+    Docker: 2
+    Kubernetes: 2
+    SQL: 4
+  industries_worked:
+    - "IT Services"
+  certifications: []
+
+location:
+  country: "India"
+  preferred_cities:
+    - "Bangalore"
+    - "Hyderabad"
+    - "Pune"
+    - "Mumbai"
+    - "Remote"
+  willing_to_relocate: true
+  remote_preference: "remote_first"
+
+narrative:
+  headline: "Backend Engineer turned distributed systems builder"
+  exit_story: "5 years building high-scale systems. Now looking for roles with engineering rigor and product impact."
+  superpowers:
+    - "Designing distributed systems"
+    - "Fast prototyping (idea to prod in 2 weeks)"
+    - "Cross-functional communication"
+  proof_points:
+    - name: "Project Alpha"
+      hero_metric: "Reduced p99 latency from 5s to 200ms"
+    - name: "Open Source Tool"
+      hero_metric: "1K+ GitHub stars"
+
+search_preferences:
+  sort_by: "relevance"
+  experience_range:
+    min: 3
+    max: 10
+  salary_filter: true
+  fresh_jobs_only: true
+  max_jobs_per_search: 50
+  apply_delay_seconds: 15
+  max_applications_per_day: 30
