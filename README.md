@@ -22,7 +22,7 @@ Automate your Naukri.com job search and applications. Scan jobs, evaluate fit, a
 ## Installation
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/naukri_automation.git
+git clone https://github.com/Abhishek214/naukri_automation.git
 cd naukri_automation
 
 python -m venv .venv
